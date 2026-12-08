@@ -7,6 +7,8 @@ let chapterSelectElement = document.getElementById('chapterSelect');
 
 let githubPrefix = window.location.href.includes('github.io') ? 'TOP-OF-THE-WORLD-COMPENDIUM/' : '';
 
+let root = document.querySelector(':root');
+
 // Contents
 
 for (let chapter = 0; chapter < sequential_chapter_pointers.length; chapter++) {
@@ -40,5 +42,9 @@ document.onkeydown = function (e) {
             break;
     };
 };
+
+let css_time_interval = setInterval((e) => {
+    root.style.setProperty('--global-time-ms', Date.now());
+}, 1);
 
 // Functions

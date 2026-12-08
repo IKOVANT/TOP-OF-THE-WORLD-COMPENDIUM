@@ -31,6 +31,9 @@
         --global-depth-half: calc(var(--global-depth) / 2);
         --global-depth-double: calc(var(--global-depth) * 2);
 
+        --global-time: 0;
+        --global-time-ms: 0;
+
     /* Individual vars */
         --self-bg-color: var(--foreground-color);
 
@@ -71,7 +74,7 @@
     .background, .midground, .foreground {
         background-color: rgba(from var(--self-bg-color) r g b / 0.8);
 
-        backdrop-filter: blur(16px) brightness(2) contrast(4) brightness(0.5);
+        backdrop-filter: brightness(0.5) contrast(2) blur(4px);
     }
 
     .background {

@@ -26,17 +26,19 @@
 
         text-shadow: 0px 2px 2px #000;
     }
-    > #read_now_flip_pages >* {
-        transform:
-            translateZ(32px)
-            translateX(-5%)
-        
-            rotateY(-30deg)
+    > #read_now_flip_pages {
+        >* {
+            transform:
+                translateZ(32px)
+                translateX(-5%)
             
-            translateX(-50%)
-            rotateY(calc(-60deg + (var(--self_order) * 15deg)))
-            translateX(50%)
-        ;
+                rotateY(-30deg)
+                
+                translateX(-50%)
+                rotateY(calc(-60deg + (var(--self_order) * 15deg)))
+                translateX(50%)
+            ;
+        }
     }
 }
 

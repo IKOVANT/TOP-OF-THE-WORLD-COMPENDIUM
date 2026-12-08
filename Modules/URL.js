@@ -22,6 +22,8 @@ function url (url = '') {
             return getNewgroundsSeriesLink(link);
         case 'NGFILE':
             return getNewgroundsFile(link)
+        case 'FILE':
+            return link
         default:
             return url
     };
